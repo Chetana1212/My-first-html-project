@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table - HTML</title>
+    
+        <style>
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 20px 0;
+        font-size: 16px;
+        font-family: Arial, sans-serif;
+        text-align: left;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+        padding: 12px 15px;
+        border: 1px solid #ddd;
+    }
+
+    th {
+        background-color: #ff4757; /* Zomato red */
+        color: #fff;
+        font-weight: bold;
+        text-transform: uppercase;
+    }
+
+    tr:nth-child(even) {
+        background-color: #f9f9f9;
+    }
+
+    tr:hover {
+        background-color: #ffeaea;
+        cursor: pointer;
+    }
+
+    caption {
+        caption-side: top;
+        margin-bottom: 10px;
+        font-size: 18px;
+        font-weight: bold;
+        color: #333;
+    }
+
+
+    </style>
+</head>
+<body>
+    <h1>Table in HTML</h1>
+    <table>
+        <!--head of the table-->
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Role</th>
+                <th>Salary</th>
+            </tr>
+
+        </thead>
+        <!--Body of the table-->
+        <tbody>
+            <tr>
+                <td>Chetna</td>
+                <td>Web Developer</td>
+                <td>$5000</td>
+            </tr>
+            <tr>
+                <td>Saniya</td>
+                <td>Web Designer</td>
+                <td>$4000</td>
+            </tr>
+            <tr>
+                <td>Riya</td>
+                <td>App Developer</td>
+                <td>$6000</td>
+            </tr>
+            <tr>
+                <td>Priya</td>
+                <td>Software Engineer</td>
+                <td>$7000</td>
+
+                <tr>
+                    <td>Thank</td>
+                    <td colspan="2">You</td>
+                </tr>
+
+        </tbody>
+    </table>
+    
+</body>
+</html>
